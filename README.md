@@ -73,15 +73,6 @@ python run.py final --dataset real2 --output results     # 400 epochs
 `core.compute_metrics` / `core.plot_*` 保留为工具函数（NRMSE_A/E/Y、SAD、SRE、ASC error），
 供论文表格或单独脚本调用；`run.py` 本身只写 `prediction.mat`。
 
-## 五个数据集与最佳参数
-
-| dataset | 尺寸 (L,P,H,W,T) | sigma | epochs | reduction | 有真值 |
-|---|---|---:|---:|---:|---|---|---|
-| syn1 | 224,3,50,50,6 | 0.0 | 400 | 16 |  是 |
-| syn2 | 198,4,50,50,15 | 0.0 | 400 | 16 |  是 |
-| syn3 | 224,3,50,50,6 | 0.0 | 400 | 16 | 是 |
-| real2 | 150,4,100,100,5 | 0.8 | 400 | 16 |  否 |
-| tahoe | 173,3,150,110,6 | 0.8 | 80 | 32 | 否 |
 
 参数在 `configs/mild.json` 的 `best` 段。`real2` / `tahoe` 没有真值，只报告 `NRMSE_Y` 与 `SAD`。
 
