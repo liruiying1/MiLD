@@ -1,0 +1,23 @@
+# 数据（体积大，放在 Releases 附件里）
+dataset/
+data/
+*.mat
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 结果与日志
+results/
+runs/
+*.log
+*.pt
+
+# macOS / 编辑器
+.DS_Store
+.cache/
+.idea/
+.vscode/
